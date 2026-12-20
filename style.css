@@ -273,3 +273,16 @@ address { font-style: normal; margin-bottom: 1rem; font-size: 1.1rem; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Úvodní fotka stránky (např. Obec) */
+.photo-hero {
+  position: relative; color: var(--white);
+  background-size: cover; background-position: center 60%;
+  min-height: clamp(260px, 42vw, 460px); display: flex; align-items: flex-end;
+  padding: 2rem 0;
+}
+.photo-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,42,102,.95), rgba(6,42,102,.75) 35%, rgba(6,42,102,.1) 75%); }
+.photo-hero h1, .photo-hero p { text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+.photo-hero .container { position: relative; }
+.photo-hero h1 { margin: 0; font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.15; }
+.photo-hero p { margin: .4rem 0 0; font-size: 1.1rem; opacity: .95; }
